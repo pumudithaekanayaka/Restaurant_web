@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials & Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Croissant+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="menu.html">Gallery & Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    
+    <header class="cover-header">
+        <div class="header-content">
+            <h1>Testimonials and Contact US</h1>
+        </div>
+    </header>
+    <section>
+        <h2>Testimonials</h2>
+        <p>We value our customers' feedback! Please share your experience with us.</p>
+        
+        <h2>Contact Us</h2>
+        <div class="card">
+            <form action="#" method="POST">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required><br>
+
+                <label for="age">Age:</label>
+                <input type="text" id="age" name="age" required><br>
+
+                <label for="birthdate">Birthdate:</label>
+                <input type="date" id="birthdate" name="birthdate" required><br>
+
+                <label for="gender">Gender:</label>
+                <div class="gender-options">
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+                    
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+                    
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </div>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+
+                <label for="contact">Contact Number:</label>
+                <input type="text" id="contact" name="contact" required><br>
+
+                <label for="contact-method">Preferred Contact Methods:</label>
+                <div class = "gender-options">
+                    <input type="checkbox" id="contact-email" name="contact-method" value="Email"> Email
+                    <input type="checkbox" id="contact-call" name="contact-method" value="Call"> Call
+                    <input type="checkbox" id="contact-text" name="contact-method" value="Text"> Text
+                </div>
+
+                <label for="feedback">Feedback/Concerns:</label><br>
+                <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="Provide your feedback or concerns here..."></textarea><br>
+
+                <input type="reset" value="Reset">
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+    </section>
+</body>
+</html>

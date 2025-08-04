@@ -1,0 +1,369 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+}
+
+.card {
+    background-color: white;
+    max-width: 600px;
+    margin: 0 auto; /* Center the card */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow for card effect */
+    margin-top: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 10px;
+    text-align: left;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="date"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+    margin: 10px 5px 10px 0;
+}
+
+form input[type="submit"],
+form input[type="reset"] {
+    margin-top: 20px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+form input[type="submit"]:hover,
+form input[type="reset"]:hover {
+    background-color: #555;
+}
+.gender-options {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between the radio buttons and labels */
+}
+
+.gender-options input[type="radio"] {
+    margin-right: 5px; /* Space between radio button and label */
+}
+.menu-list {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.menu-header h2 {
+    font-size: 28px;
+    color: #333;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.menu-item {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.menu-details {
+    padding: 15px;
+}
+
+.menu-details h3 {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.menu-details .description {
+    font-size: 14px;
+    color: #555;
+}
+
+.menu-details .price {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.menu-details .item-code {
+    font-size: 12px;
+    color: #888;
+}
+.cover-header {
+    position: relative;
+    width: 100%;
+    height: 400px; /* Adjust height as needed */
+    overflow: hidden;
+}
+
+.cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the entire header without distortion */
+}
+
+.header-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background for better text visibility */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.header-content p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Container for the specials section */
+.specials {
+    padding: 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+/* Heading of the specials section */
+.specials h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Paragraph text in the specials section */
+.specials p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+/* List of specials */
+.specials-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Individual special item */
+.special-item {
+    width: 280px;
+    margin: 10px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+/* Image styling */
+.special-item img {
+    width: 100%;
+    height: 200px; /* Fixed height for consistent size */
+    object-fit: cover; /* Ensures images cover the area without distortion */
+    border-radius: 10px;
+}
+
+/* Details of the special item */
+.special-details {
+    padding: 10px 0;
+}
+
+/* Special item name */
+.special-details h3 {
+    margin: 10px 0 5px;
+    font-size: 22px;
+    color: #333;
+}
+
+/* Description of the special item */
+.special-details .description {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Price of the special item */
+.special-details .price {
+    font-size: 18px;
+    color: #e63946;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'Baguette';
+    src: url('fonts/baguette.woff2') format('woff2'), /* Ensure you have the correct path */
+         url('fonts/baguette.woff') format('woff'),
+         url('fonts/baguette.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.cover-header h1{
+    font-family: 'Baguette', sans-serif; /* 'sans-serif' as fallback */
+    font-size: 48px; /* Adjust the size as needed */
+    color: #333; /* Example color */
+    text-align: center; /* Center the text */
+    margin: 0;
+    padding: 10px 0;
+}
+
+/* Additional styling for better presentation */
+.cover-header .header-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Add the CAM font face */
+@font-face {
+    font-family: 'CAM';
+    src: url('fonts/CAM.woff2') format('woff2'), /* Adjust path as necessary */
+         url('fonts/CAM.woff') format('woff'),
+         url('fonts/CAM.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Apply the CAM font to the nav section */
+nav {
+    font-family: 'CAM', sans-serif; /* Use 'sans-serif' as a fallback */
+    font-size: 18px; /* Adjust font size as needed */
+    color: #333; /* Optional: Set a color for the text */
+}
+
+/* Optional: Styling for links within the nav */
+nav ul li a {
+    text-decoration: none; /* Remove underline */
+    color: white; /* Inherit color from the nav */
+    padding: 10px 20px; /* Adjust padding for links */
+    transition: color 0.3s ease; /* Smooth color transition */
+}
+
+nav ul li a:hover {
+    color: #007BFF; /* Change color on hover */
+}
+
+/* Apply a background image to the body */
+body {
+    background-image: url('images/background.jpg'); /* Adjust the path to your image */
+    background-size: cover; /* Cover the entire screen */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent the image from repeating */
+    background-attachment: fixed; /* Make the background fixed when scrolling */
+    font-family: Arial, sans-serif; /* Optional: Set a default font */
+    color: #333; /* Optional: Set a default text color for readability */
+}
+
+/* Optional: Style for the section to enhance readability */
+section {
+    background-color: rgba(255, 255, 255, 0.8); /* White background with transparency for readability */
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 20px auto; /* Center the section */
+}
+
+@font-face {
+    font-family: 'Croissant';
+    src: url('fonts/croissant.ttf') format('truetype');
+}
+
+/* Applying Croissant font globally */
+body, h1, h2, h3, h4, h5, h6, p, a, ul, li, nav, header, section, footer {
+    font-family: 'Croissant', sans-serif; /* Use the font name defined in Google Fonts or @font-face */
+}
+
+/* Specific font styling */
+nav a {
+    font-family: 'CAM', sans-serif; /* If the nav is still intended to have a different font */
+}
+
+h2 {
+    font-family: 'Baguette', sans-serif; /* If h2 should keep using 'Baguette' font */
+}
+
+
+
